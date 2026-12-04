@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChatApex OS</string>
+    <string name="accessibility_service_description">ChatApex OS Full-Device Automation Engine: automates WhatsApp messaging, YouTube playback, Play Store app installs, Reels/Shorts scrolling, contact blocking, and Cross-AI (Gemini/ChatGPT) control.</string>
+</resources>
